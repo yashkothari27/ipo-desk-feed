@@ -19,18 +19,18 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 2.4,
-    "qib": 0.66,
-    "nii": 6.9,
-    "retail": 1.46
+    "total": 3.28,
+    "qib": 0.79,
+    "nii": 9.08,
+    "retail": 2.23
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
    "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html",
-   "gmp": 4.5,
-   "gmpPercent": 1.7,
+   "gmp": 5,
+   "gmpPercent": 1.9,
    "gmpRange": [
-    4,
+    5,
     5
    ],
    "gmpSources": 2,
@@ -45,9 +45,39 @@
     ],
     [
      "2026-12-29",
-     4.5
+     5
     ]
-   ]
+   ],
+   "company": {
+    "about": "Transline Technologies builds and installs security and surveillance systems, biometric authentication platforms and AI-based software. It earns from integration projects, software subscriptions, hardware and software sales and maintenance. Its customers include government bodies, public sector undertakings and private businesses.",
+    "founded": 2001,
+    "md": "Arun Gupta",
+    "sector": "Security and surveillance technology",
+    "faceValue": 2,
+    "documentUrl": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 225.89,
+       "profit": 35.47
+      },
+      {
+       "year": "FY2025",
+       "revenue": 371.08,
+       "profit": 48.33
+      },
+      {
+       "year": "FY2026",
+       "revenue": 488.46,
+       "profit": 70.28
+      }
+     ]
+    },
+    "promoterHoldingPct": 67.41
+   }
   },
   {
    "id": "oswal-cables-ipo",
@@ -66,18 +96,18 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 0.86,
-    "qib": 0.28,
-    "nii": 0.93,
-    "retail": 1.14
+    "total": 1.33,
+    "qib": 0.46,
+    "nii": 1.71,
+    "retail": 1.66
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "gmp": 3.5,
-   "gmpPercent": 3.3,
+   "gmp": 3,
+   "gmpPercent": 2.8,
    "gmpRange": [
-    3,
+    2,
     4
    ],
    "gmpSources": 2,
@@ -88,9 +118,40 @@
     ],
     [
      "2026-12-29",
-     3.5
+     3
     ]
-   ]
+   ],
+   "company": {
+    "about": "Oswal Cables makes conductors and cables used in power transmission and distribution, renewable energy, railways and industry. It supplies customers in India and exports to other countries, with North America its largest recent export market.",
+    "founded": 1971,
+    "md": "Gaurav Talera",
+    "sector": "Power cables and conductors",
+    "faceValue": 5,
+    "isin": "INE2HP101027",
+    "documentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797933083646.PDF",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 487.75,
+       "profit": 26.74
+      },
+      {
+       "year": "FY2025",
+       "revenue": 630.42,
+       "profit": 29.77
+      },
+      {
+       "year": "FY2026",
+       "revenue": 614.77,
+       "profit": 28.93
+      }
+     ]
+    },
+    "promoterHoldingPct": 60.74
+   }
   },
   {
    "id": "shriram-food-industry-ipo",
@@ -109,10 +170,10 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 4.29,
-    "qib": 15.67,
-    "nii": 10.93,
-    "retail": 1.38
+    "total": 5.69,
+    "qib": 15.81,
+    "nii": 13.79,
+    "retail": 2.2
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
@@ -129,7 +190,38 @@
      "2026-12-29",
      0
     ]
-   ]
+   ],
+   "company": {
+    "about": "Shriram Food Industry mainly exports rice to other businesses overseas, including parboiled, white and broken rice. It runs facilities in Nagpur and Kachchh, and also sells rice bought ready-processed from third parties. It is part of the Greta Group.",
+    "founded": 2014,
+    "md": "Anup Ramavtar Goyal",
+    "sector": "Rice processing and export",
+    "faceValue": 10,
+    "isin": "INE0QY301015",
+    "documentUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 666.05,
+       "profit": 14.48
+      },
+      {
+       "year": "FY2025",
+       "revenue": 1359.45,
+       "profit": 42.76
+      },
+      {
+       "year": "FY2026",
+       "revenue": 1346.15,
+       "profit": 32.35
+      }
+     ]
+    },
+    "promoterHoldingPct": 93.45
+   }
   },
   {
    "id": "conceptia-technologies-ipo",
@@ -148,19 +240,19 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 95.93,
+    "total": 179.89,
     "qib": 0.01,
-    "nii": 119.68,
-    "retail": 136.6
+    "nii": 239,
+    "retail": 247.65
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
    "registrar": "Integrated Registry",
    "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx",
-   "gmp": 47.3,
-   "gmpPercent": 58.4,
+   "gmp": 46,
+   "gmpPercent": 56.8,
    "gmpRange": [
-    47,
-    47.5
+    45,
+    47
    ],
    "gmpSources": 2,
    "gmpHistory": [
@@ -170,9 +262,40 @@
     ],
     [
      "2026-12-29",
-     47.3
+     46
     ]
-   ]
+   ],
+   "company": {
+    "about": "Conceptia Technologies is a Bengaluru-based engineering company with roots in naval architecture and marine design. It provides engineering services, resells engineering software such as SolidWorks, and supplies skilled technical staff to marine, aerospace, defence, energy and manufacturing clients.",
+    "founded": 2004,
+    "md": "Anildas Narayanapillai Thulasidas",
+    "sector": "Engineering services and software",
+    "faceValue": 10,
+    "isin": "INE1MDB01015",
+    "documentUrl": "https://www.conceptia.in/wp-content/uploads/2026/12/Conceptia_RHP-19122026.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 68.19,
+       "profit": 3.13
+      },
+      {
+       "year": "FY2025",
+       "revenue": 62.2,
+       "profit": 1.79
+      },
+      {
+       "year": "FY2026",
+       "revenue": 91.78,
+       "profit": 6.03
+      }
+     ]
+    },
+    "promoterHoldingPct": 52.5
+   }
   },
   {
    "id": "ndr-invit-trust-ipo",
@@ -212,7 +335,30 @@
      "2026-12-29",
      0
     ]
-   ]
+   ],
+   "company": {
+    "about": "NDR InvIT is an infrastructure investment trust that owns warehouses and industrial parks across 18 Indian cities and earns rental income from them. It is sponsored by NDR Warehousing. Its units are already privately listed, and this offer converts it into a publicly offered trust; investors buy units, not company shares.",
+    "founded": 2023,
+    "sector": "Warehousing infrastructure investment trust",
+    "isin": "INE0Q7Q23015",
+    "documentUrl": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf",
+    "source": "Offer document, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2025",
+       "revenue": 324.11,
+       "profit": 136.73
+      },
+      {
+       "year": "FY2026",
+       "revenue": 420.24,
+       "profit": 113.44
+      }
+     ]
+    }
+   }
   },
   {
    "id": "supreet-chemicals-ipo",
@@ -240,10 +386,10 @@
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
    "allotmentOut": true,
-   "gmp": 10,
-   "gmpPercent": 7,
+   "gmp": 9.5,
+   "gmpPercent": 6.7,
    "gmpRange": [
-    9,
+    8,
     11
    ],
    "gmpSources": 2,
@@ -254,9 +400,39 @@
     ],
     [
      "2026-12-29",
-     10
+     9.5
     ]
-   ]
+   ],
+   "company": {
+    "about": "Supreet Chemicals makes specialty chemical intermediates, the ingredients other manufacturers use to make their products. Its customers are in textiles, pharmaceuticals, performance chemicals, personal care and agrochemicals. It is based in Vapi, Gujarat.",
+    "founded": 1992,
+    "md": "Manjeetsingh Gurbirsingh Sarna",
+    "sector": "Specialty chemicals",
+    "faceValue": 2,
+    "documentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404225618.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 239.76,
+       "profit": 25.59
+      },
+      {
+       "year": "FY2025",
+       "revenue": 362.55,
+       "profit": 51.92
+      },
+      {
+       "year": "FY2026",
+       "revenue": 407.29,
+       "profit": 58.22
+      }
+     ]
+    },
+    "promoterHoldingPct": 68.16
+   }
   },
   {
    "id": "krishna-buildspace-ipo",
@@ -300,7 +476,38 @@
      "2026-12-29",
      3.5
     ]
-   ]
+   ],
+   "company": {
+    "about": "Krishna Buildspace is an Ahmedabad-based engineering, procurement and construction company that handles projects from design through execution. Its work is mostly won through competitive tenders, and its subsidiaries handle specialised parts such as mechanical, electrical, plumbing and wastewater work.",
+    "founded": 2013,
+    "md": "Sandip Mohanbhai Sorathia",
+    "sector": "Construction and infrastructure (EPC)",
+    "faceValue": 10,
+    "isin": "INE1L6W01015",
+    "documentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797404463504.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 172.08,
+       "profit": 11.3
+      },
+      {
+       "year": "FY2025",
+       "revenue": 183.29,
+       "profit": 15.1
+      },
+      {
+       "year": "FY2026",
+       "revenue": 255.81,
+       "profit": 25.08
+      }
+     ]
+    },
+    "promoterHoldingPct": 94.95
+   }
   },
   {
    "id": "sagar-defence-engineering-ipo",
@@ -344,7 +551,37 @@
      "2026-12-29",
      0.8
     ]
-   ]
+   ],
+   "company": {
+    "about": "Sagar Defence Engineering designs and manufactures unmanned systems for use at sea, underwater, in the air and in hazardous settings. Its own autonomy and command software runs across these platforms. It serves defence, commercial, scientific and industrial uses.",
+    "founded": 2015,
+    "md": "Nikunj Parashar",
+    "sector": "Defence and unmanned systems",
+    "faceValue": 2,
+    "documentUrl": "https://live.jmfl.com/od/UploadedFiles/48F6B055-33A2-40A5-B3E0-5029D1F8A256.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 39.5,
+       "profit": -6.26
+      },
+      {
+       "year": "FY2025",
+       "revenue": 103.88,
+       "profit": 30.86
+      },
+      {
+       "year": "FY2026",
+       "revenue": 254.59,
+       "profit": 87.9
+      }
+     ]
+    },
+    "promoterHoldingPct": 41.11
+   }
   },
   {
    "id": "maharaja-polyfab-ipo",
@@ -378,7 +615,38 @@
      "2026-12-29",
      0
     ]
-   ]
+   ],
+   "company": {
+    "about": "Maharaja Polyfab makes polypropylene woven and laminated bags used to pack goods such as animal feed, food products, minerals and seeds. It sells to business customers and runs two manufacturing units in Bargarh, Odisha.",
+    "founded": 2021,
+    "md": "Rohit Sharma",
+    "sector": "Packaging",
+    "faceValue": 10,
+    "isin": "INE2KOI01019",
+    "documentUrl": "https://www.bsesme.com/download/315375/SME_IPO%20InPrinciple/DPMPL12092026_20260912185453.pdf",
+    "source": "Draft prospectus, September 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 18.5,
+       "profit": 0.82
+      },
+      {
+       "year": "FY2025",
+       "revenue": 23.49,
+       "profit": 2.87
+      },
+      {
+       "year": "FY2026",
+       "revenue": 56.17,
+       "profit": 10.66
+      }
+     ]
+    },
+    "promoterHoldingPct": 76.57
+   }
   },
   {
    "id": "ecofuel-systems-india-ipo",
