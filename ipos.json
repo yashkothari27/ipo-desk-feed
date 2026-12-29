@@ -33,7 +33,21 @@
     4,
     5
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-23",
+     18
+    ],
+    [
+     "2026-12-28",
+     14
+    ],
+    [
+     "2026-12-29",
+     4.5
+    ]
+   ]
   },
   {
    "id": "oswal-cables-ipo",
@@ -66,7 +80,17 @@
     3,
     4
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-28",
+     5
+    ],
+    [
+     "2026-12-29",
+     3.5
+    ]
+   ]
   },
   {
    "id": "shriram-food-industry-ipo",
@@ -99,7 +123,13 @@
     0,
     0
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-29",
+     0
+    ]
+   ]
   },
   {
    "id": "conceptia-technologies-ipo",
@@ -132,7 +162,17 @@
     47,
     47.5
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-28",
+     50
+    ],
+    [
+     "2026-12-29",
+     47.3
+    ]
+   ]
   },
   {
    "id": "ndr-invit-trust-ipo",
@@ -166,7 +206,13 @@
     0,
     0
    ],
-   "gmpSources": 1
+   "gmpSources": 1,
+   "gmpHistory": [
+    [
+     "2026-12-29",
+     0
+    ]
+   ]
   },
   {
    "id": "supreet-chemicals-ipo",
@@ -200,7 +246,17 @@
     9,
     11
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-23",
+     11
+    ],
+    [
+     "2026-12-29",
+     10
+    ]
+   ]
   },
   {
    "id": "krishna-buildspace-ipo",
@@ -234,7 +290,17 @@
     2,
     5
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-23",
+     5
+    ],
+    [
+     "2026-12-29",
+     3.5
+    ]
+   ]
   },
   {
    "id": "sagar-defence-engineering-ipo",
@@ -268,7 +334,17 @@
     0.5,
     1
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-23",
+     1
+    ],
+    [
+     "2026-12-29",
+     0.8
+    ]
+   ]
   },
   {
    "id": "maharaja-polyfab-ipo",
@@ -296,7 +372,13 @@
     0,
     0
    ],
-   "gmpSources": 2
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-29",
+     0
+    ]
+   ]
   },
   {
    "id": "ecofuel-systems-india-ipo",
