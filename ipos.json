@@ -19,10 +19,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 3.28,
+    "total": 3.3,
     "qib": 0.79,
-    "nii": 9.08,
-    "retail": 2.23
+    "nii": 9.12,
+    "retail": 2.24
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
@@ -96,10 +96,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 1.33,
+    "total": 1.35,
     "qib": 0.46,
-    "nii": 1.71,
-    "retail": 1.66
+    "nii": 1.76,
+    "retail": 1.68
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
@@ -170,10 +170,10 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 5.69,
+    "total": 5.72,
     "qib": 15.81,
-    "nii": 13.79,
-    "retail": 2.2
+    "nii": 13.84,
+    "retail": 2.22
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
@@ -240,10 +240,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 179.89,
+    "total": 180.66,
     "qib": 0.01,
-    "nii": 239,
-    "retail": 247.65
+    "nii": 239.75,
+    "retail": 248.87
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
    "registrar": "Integrated Registry",
@@ -386,10 +386,10 @@
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
    "allotmentOut": true,
-   "gmp": 9.5,
-   "gmpPercent": 6.7,
+   "gmp": 10.3,
+   "gmpPercent": 7.3,
    "gmpRange": [
-    8,
+    9.5,
     11
    ],
    "gmpSources": 2,
@@ -400,7 +400,7 @@
     ],
     [
      "2026-12-29",
-     9.5
+     10.3
     ]
    ],
    "company": {
@@ -460,10 +460,10 @@
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
    "allotmentOut": true,
-   "gmp": 3.5,
-   "gmpPercent": 2.6,
+   "gmp": 4,
+   "gmpPercent": 2.9,
    "gmpRange": [
-    2,
+    3,
     5
    ],
    "gmpSources": 2,
@@ -474,7 +474,7 @@
     ],
     [
      "2026-12-29",
-     3.5
+     4
     ]
    ],
    "company": {
