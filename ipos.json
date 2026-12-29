@@ -1,0 +1,1312 @@
+{
+ "updatedAt": "2026-12-29",
+ "attribution": "IPO data from Groww (https://groww.in/ipo)",
+ "ipos": [
+  {
+   "id": "transline-technologies-ipo",
+   "name": "Transline Technologies",
+   "type": "mainboard",
+   "priceBand": [
+    252,
+    265
+   ],
+   "lotSize": 56,
+   "issueSizeCr": 429.07,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-04"
+   },
+   "subscription": {
+    "total": 2.33,
+    "qib": 0.66,
+    "nii": 6.74,
+    "retail": 1.38
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "oswal-cables-ipo",
+   "name": "Oswal Cables",
+   "type": "mainboard",
+   "priceBand": [
+    100,
+    106
+   ],
+   "lotSize": 141,
+   "issueSizeCr": 435,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-04"
+   },
+   "subscription": {
+    "total": 0.83,
+    "qib": 0.28,
+    "nii": 0.87,
+    "retail": 1.11
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "shriram-food-industry-ipo",
+   "name": "Shriram Food Industry",
+   "type": "mainboard",
+   "priceBand": [
+    52,
+    57
+   ],
+   "lotSize": 260,
+   "issueSizeCr": 150.48,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-01"
+   },
+   "subscription": {
+    "total": 4.17,
+    "qib": 15.67,
+    "nii": 10.66,
+    "retail": 1.32
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "conceptia-technologies-ipo",
+   "name": "Conceptia Technologies",
+   "type": "sme",
+   "priceBand": [
+    77,
+    81
+   ],
+   "lotSize": 1600,
+   "issueSizeCr": 21.07,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-04"
+   },
+   "subscription": {
+    "total": 88.64,
+    "qib": 0.01,
+    "nii": 111.17,
+    "retail": 125.87
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
+   "registrar": "Integrated Registry",
+   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx"
+  },
+  {
+   "id": "ndr-invit-trust-ipo",
+   "name": "NDR INVIT Trust",
+   "type": "mainboard",
+   "priceBand": [
+    144,
+    145
+   ],
+   "lotSize": 103,
+   "issueSizeCr": 750,
+   "dates": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allotment": "2026-12-28",
+    "listing": "2026-12-31"
+   },
+   "subscription": {
+    "total": 0.74,
+    "qib": 0.96,
+    "nii": 0.47,
+    "retail": 0
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/NDRINVITTrust_27153483_92808.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "allotmentOut": true
+  },
+  {
+   "id": "supreet-chemicals-ipo",
+   "name": "Supreet Chemicals",
+   "type": "mainboard",
+   "priceBand": [
+    134,
+    142
+   ],
+   "lotSize": 105,
+   "issueSizeCr": 400,
+   "dates": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "listing": "2026-12-30"
+   },
+   "subscription": {
+    "total": 42.14,
+    "qib": 27.38,
+    "nii": 118.19,
+    "retail": 17.97
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SupreetChemicalsLtd_13092851_95832.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "allotmentOut": true
+  },
+  {
+   "id": "krishna-buildspace-ipo",
+   "name": "Krishna Buildspace",
+   "type": "mainboard",
+   "priceBand": [
+    129,
+    136
+   ],
+   "lotSize": 110,
+   "issueSizeCr": 134.64,
+   "dates": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "listing": "2026-12-30"
+   },
+   "subscription": {
+    "total": 6.28,
+    "qib": 1.9,
+    "nii": 9.95,
+    "retail": 7.2
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/KRISHNABUILDSPACELIMITED_34759638_96387.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "allotmentOut": true
+  },
+  {
+   "id": "sagar-defence-engineering-ipo",
+   "name": "Sagar Defence Engineering",
+   "type": "mainboard",
+   "priceBand": [
+    93,
+    98
+   ],
+   "lotSize": 153,
+   "issueSizeCr": 3409.5,
+   "dates": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "listing": "2026-12-30"
+   },
+   "subscription": {
+    "total": 1.72,
+    "qib": 1.4,
+    "nii": 1.71,
+    "retail": 2.7
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SagarDefenceEngineeringLtd_84016506_97893.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "allotmentOut": true
+  },
+  {
+   "id": "maharaja-polyfab-ipo",
+   "name": "Maharaja Polyfab",
+   "type": "sme",
+   "priceBand": [
+    84,
+    84
+   ],
+   "lotSize": 1600,
+   "issueSizeCr": 47.07,
+   "dates": {
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "allotment": "2026-12-28",
+    "listing": "2026-12-30"
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MaharajaPolyfabLtd_84260698_97597.png",
+   "registrar": "Purva Sharegistry",
+   "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
+   "allotmentOut": true
+  },
+  {
+   "id": "ecofuel-systems-india-ipo",
+   "name": "Ecofuel Systems India",
+   "type": "sme",
+   "priceBand": [
+    108,
+    108
+   ],
+   "dates": {
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "allotment": "2026-12-24",
+    "listing": "2026-12-29"
+   },
+   "subscription": {
+    "total": 3.71
+   },
+   "listingPrice": 90,
+   "listingGainPercent": -16.67,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/EcoFuelSystemsIndiaLtd_99008847_81099.png",
+   "registrar": "Skyline",
+   "registrarUrl": "https://www.skylinerta.com/ipo.php"
+  },
+  {
+   "id": "neptune-holidays-ipo",
+   "name": "Neptune Holidays",
+   "type": "sme",
+   "priceBand": [
+    72,
+    72
+   ],
+   "dates": {
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "allotment": "2026-12-24",
+    "listing": "2026-12-29"
+   },
+   "subscription": {
+    "total": 1.11
+   },
+   "listingPrice": 72,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/NEPTUNEHOLIDAYSLIMITED_82495036_94566.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "apar-advertisers-ipo",
+   "name": "Apar Advertisers",
+   "type": "sme",
+   "priceBand": [
+    75,
+    75
+   ],
+   "dates": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allotment": "2026-12-23",
+    "listing": "2026-12-28"
+   },
+   "subscription": {
+    "total": 9.3
+   },
+   "listingPrice": 80,
+   "listingGainPercent": 6.67,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AparAdvertisersLtd_49193579_97265.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "anjali-labtech-ipo",
+   "name": "Anjali Labtech",
+   "type": "mainboard",
+   "priceBand": [
+    539,
+    539
+   ],
+   "dates": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "allotment": "2026-12-23",
+    "listing": "2026-12-28"
+   },
+   "subscription": {
+    "total": 103.03
+   },
+   "listingPrice": 807.4,
+   "listingGainPercent": 49.8,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AnjaliLabTechLtd_73188092_97691.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "appl-containers-ipo",
+   "name": "Appl Containers",
+   "type": "mainboard",
+   "priceBand": [
+    819,
+    819
+   ],
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "listing": "2026-12-24"
+   },
+   "subscription": {
+    "total": 8.48
+   },
+   "listingPrice": 850,
+   "listingGainPercent": 3.79,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/APPLContainersLtd_36786997_95918.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "hotel-polo-towers-ipo",
+   "name": "Hotel Polo Towers",
+   "type": "mainboard",
+   "priceBand": [
+    268,
+    268
+   ],
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "listing": "2026-12-24"
+   },
+   "subscription": {
+    "total": 1.09
+   },
+   "listingPrice": 240,
+   "listingGainPercent": -10.45,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/HOTELPOLOTOWERSLIMITED_37035230_96062.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "ujin-pharma-ipo",
+   "name": "Ujin Pharma",
+   "type": "mainboard",
+   "priceBand": [
+    153,
+    153
+   ],
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "listing": "2026-12-24"
+   },
+   "subscription": {
+    "total": 9.56
+   },
+   "listingPrice": 166,
+   "listingGainPercent": 8.5,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/UjinPharmaLtd_67565757_97092.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "carlsberg-india-ipo",
+   "name": "Carlsberg India",
+   "type": "mainboard",
+   "priceBand": [
+    425,
+    425
+   ],
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "listing": "2026-12-24"
+   },
+   "subscription": {
+    "total": 64.68
+   },
+   "listingPrice": 509,
+   "listingGainPercent": 19.76,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/CarlsbergIndiaLtd_68449580_70667.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "harit-industries-ipo",
+   "name": "Harit Industries",
+   "type": "sme",
+   "priceBand": [
+    120,
+    120
+   ],
+   "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "allotment": "2026-12-22",
+    "listing": "2026-12-24"
+   },
+   "subscription": {
+    "total": 4
+   },
+   "listingPrice": 114,
+   "listingGainPercent": -5,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/HaritIndustriesLtd_35493580_96514.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "svatantra-microfin-ipo",
+   "name": "Svatantra Microfin",
+   "type": "mainboard",
+   "priceBand": [
+    110,
+    110
+   ],
+   "dates": {
+    "open": "2026-12-16",
+    "close": "2026-12-18",
+    "allotment": "2026-12-21",
+    "listing": "2026-12-23"
+   },
+   "subscription": {
+    "total": 2.24
+   },
+   "listingPrice": 112,
+   "listingGainPercent": 1.82,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SvatantraMicrofinLtd_40065794_73250.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "sillverton-industries-ipo",
+   "name": "Sillverton Industries",
+   "type": "mainboard",
+   "priceBand": [
+    72,
+    72
+   ],
+   "dates": {
+    "open": "2026-12-16",
+    "close": "2026-12-18",
+    "allotment": "2026-12-21",
+    "listing": "2026-12-23"
+   },
+   "subscription": {
+    "total": 7.3
+   },
+   "listingPrice": 71,
+   "listingGainPercent": -1.39,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SILLVERTONINDUSTRIESLIMITED_10577333_74519.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "dasra-healthcare-ipo",
+   "name": "Dasra Healthcare",
+   "type": "sme",
+   "priceBand": [
+    194,
+    194
+   ],
+   "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "listing": "2026-12-22"
+   },
+   "subscription": {
+    "total": 2.04
+   },
+   "listingPrice": 180,
+   "listingGainPercent": -7.22,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/DasraHealthcareLtd_44099323_94323.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "meta-tech-ventures-ipo",
+   "name": "Meta Tech Ventures",
+   "type": "sme",
+   "priceBand": [
+    77,
+    77
+   ],
+   "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "listing": "2026-12-22"
+   },
+   "listingPrice": 61.6,
+   "listingGainPercent": -20,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MetaTechVenturesLtd_63932095_97452.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "paptech-corp-ipo",
+   "name": "Paptech Corp",
+   "type": "sme",
+   "priceBand": [
+    100,
+    100
+   ],
+   "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "listing": "2026-12-22"
+   },
+   "subscription": {
+    "total": 1.12
+   },
+   "listingPrice": 100.08,
+   "listingGainPercent": 0.08,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/PaptechCorpLtd_32413765_97576.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "alps-digital-devices-ipo",
+   "name": "Alps Digital Device",
+   "type": "sme",
+   "priceBand": [
+    118,
+    118
+   ],
+   "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "allotment": "2026-12-18",
+    "listing": "2026-12-22"
+   },
+   "subscription": {
+    "total": 20.04
+   },
+   "listingPrice": 118,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AlpsDigitalDevicesLtd_60129357_98002.png",
+   "registrar": "Cameo",
+   "registrarUrl": "https://ipostatus1.cameoindia.com/"
+  },
+  {
+   "id": "oyo-ipo",
+   "name": "Oravel Stays (OYO)",
+   "type": "mainboard",
+   "priceBand": [
+    13,
+    13
+   ],
+   "dates": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "listing": "2026-12-18"
+   },
+   "subscription": {
+    "total": 1.73
+   },
+   "listingPrice": 13.5,
+   "listingGainPercent": 3.85,
+   "logo": "https://assets-netstorage.groww.in/stock-assets/logos2/OYO_PRISM.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "atomberg-technologies-ipo",
+   "name": "Atomberg Technologies",
+   "type": "mainboard",
+   "priceBand": [
+    127,
+    127
+   ],
+   "dates": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "listing": "2026-12-18"
+   },
+   "subscription": {
+    "total": 132.3
+   },
+   "listingPrice": 166,
+   "listingGainPercent": 30.71,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AtombergTechnologiesLtd_18747644_75650.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "govindah-nutrition-ipo",
+   "name": "Govindah Nutrition",
+   "type": "sme",
+   "priceBand": [
+    178,
+    178
+   ],
+   "dates": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "allotment": "2026-12-16",
+    "listing": "2026-12-18"
+   },
+   "subscription": {
+    "total": 2.12
+   },
+   "listingPrice": 142.4,
+   "listingGainPercent": -20,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/GovindahNutritionLtd_67660520_95927.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "social-worth-technologies-ipo",
+   "name": "Social Worth Technologies (Fibe)",
+   "type": "mainboard",
+   "priceBand": [
+    179,
+    179
+   ],
+   "dates": {
+    "open": "2026-12-10",
+    "close": "2026-12-14",
+    "allotment": "2026-12-15",
+    "listing": "2026-12-17"
+   },
+   "subscription": {
+    "total": 2.76
+   },
+   "listingPrice": 177.95,
+   "listingGainPercent": -0.59,
+   "logo": "https://assets-netstorage.groww.in/stock-assets/logos2/fibe.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "lalbaba-engineering-ipo",
+   "name": "Lalbaba Engineering",
+   "type": "mainboard",
+   "priceBand": [
+    422,
+    422
+   ],
+   "dates": {
+    "open": "2026-12-10",
+    "close": "2026-12-14",
+    "allotment": "2026-12-15",
+    "listing": "2026-12-17"
+   },
+   "subscription": {
+    "total": 62.48
+   },
+   "listingPrice": 530.05,
+   "listingGainPercent": 25.6,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/LalbabaEngineeringLtd_88578589_96011.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "incred-holdings-ipo",
+   "name": "Incred Holdings",
+   "type": "mainboard",
+   "priceBand": [
+    130,
+    130
+   ],
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "listing": "2026-12-16"
+   },
+   "subscription": {
+    "total": 4.35
+   },
+   "listingPrice": 129.8,
+   "listingGainPercent": -0.15,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/IncredHoldingsLtd_28296571_88068.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "aditya-creative-ornaments-ipo",
+   "name": "Aditya Creative",
+   "type": "sme",
+   "priceBand": [
+    106,
+    106
+   ],
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "listing": "2026-12-16"
+   },
+   "subscription": {
+    "total": 1.4
+   },
+   "listingPrice": 105.9,
+   "listingGainPercent": -0.09,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AdityaCreativeOrnamentsLtd_42477043_97555.png",
+   "registrar": "Integrated Registry",
+   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx"
+  },
+  {
+   "id": "veritas-finance-ipo",
+   "name": "Veritas Finance",
+   "type": "mainboard",
+   "priceBand": [
+    351,
+    351
+   ],
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "listing": "2026-12-16"
+   },
+   "subscription": {
+    "total": 1.06
+   },
+   "listingPrice": 325,
+   "listingGainPercent": -7.41,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/VERITASFINANCELIMITED_38251966_71574.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "sobo-films-holdings-ipo",
+   "name": "Sobo Films Holding",
+   "type": "sme",
+   "priceBand": [
+    81,
+    81
+   ],
+   "dates": {
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "allotment": "2026-12-14",
+    "listing": "2026-12-16"
+   },
+   "subscription": {
+    "total": 1.41
+   },
+   "listingPrice": 79,
+   "listingGainPercent": -2.47,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SOBOFILMSHOLDINGLIMITED_87135503_95976.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "mehta-hitech-industries-ipo",
+   "name": "Mehta Hitech Industries",
+   "type": "mainboard",
+   "priceBand": [
+    240,
+    240
+   ],
+   "dates": {
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "allotment": "2026-12-11",
+    "listing": "2026-12-15"
+   },
+   "subscription": {
+    "total": 82.05
+   },
+   "listingPrice": 270,
+   "listingGainPercent": 12.5,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MEHTAHITECHINDUSTRIESLIMITED_11362775_96378.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "milestone-gears-ipo",
+   "name": "Milestone Gears",
+   "type": "mainboard",
+   "priceBand": [
+    222,
+    222
+   ],
+   "dates": {
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "allotment": "2026-12-11",
+    "listing": "2026-12-15"
+   },
+   "subscription": {
+    "total": 1
+   },
+   "listingPrice": 227,
+   "listingGainPercent": 2.25,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MilestoneGearsLtd_71017106_72831.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "mother-agri-food-ipo",
+   "name": "Mother Agri Food",
+   "type": "sme",
+   "priceBand": [
+    42,
+    42
+   ],
+   "dates": {
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "allotment": "2026-12-11",
+    "listing": "2026-12-15"
+   },
+   "subscription": {
+    "total": 3.57
+   },
+   "listingPrice": 45,
+   "listingGainPercent": 7.14,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MotherAgriFoodLtd_26970870_96354.png",
+   "registrar": "Purva Sharegistry",
+   "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query"
+  },
+  {
+   "id": "shreyas-fabtech-ipo",
+   "name": "Shreyas Fabtech",
+   "type": "sme",
+   "priceBand": [
+    70,
+    70
+   ],
+   "dates": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "allotment": "2026-12-10",
+    "listing": "2026-12-14"
+   },
+   "subscription": {
+    "total": 7.09
+   },
+   "listingPrice": 79.95,
+   "listingGainPercent": 14.21,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShreyasFabtechLtd_23943781_92686.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "gujarat-victory-forging-ipo",
+   "name": "Gujarat Victory Forgings",
+   "type": "mainboard",
+   "priceBand": [
+    152,
+    152
+   ],
+   "dates": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "allotment": "2026-12-10",
+    "listing": "2026-12-14"
+   },
+   "subscription": {
+    "total": 2.94
+   },
+   "listingPrice": 152,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/GujaratVictoryforgingsLtd_96325523_96755.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "yogiraj-powertech-ipo",
+   "name": "Yogiraj Powertech",
+   "type": "sme",
+   "priceBand": [
+    81,
+    81
+   ],
+   "dates": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "allotment": "2026-12-10",
+    "listing": "2026-12-14"
+   },
+   "subscription": {
+    "total": 1.71
+   },
+   "listingPrice": 81,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/YogirajPowertechLtd_93831864_96765.png",
+   "registrar": "Integrated Registry",
+   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx"
+  },
+  {
+   "id": "cloud-interiors-ipo",
+   "name": "Cloud Interiors",
+   "type": "sme",
+   "priceBand": [
+    66,
+    66
+   ],
+   "dates": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "allotment": "2026-12-10",
+    "listing": "2026-12-14"
+   },
+   "subscription": {
+    "total": 20.11
+   },
+   "listingPrice": 63,
+   "listingGainPercent": -4.55,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/CloudInteriorsLtd_26214091_96999.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "integris-medtech-ipo",
+   "name": "Integris Medtech",
+   "type": "mainboard",
+   "priceBand": [
+    473,
+    473
+   ],
+   "dates": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "listing": "2026-12-11"
+   },
+   "subscription": {
+    "total": 1.91
+   },
+   "listingPrice": 480,
+   "listingGainPercent": 1.48,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/INTEGRISMEDTECHLIMITED_31094515_96154.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "travelstack-tech-ipo",
+   "name": "Travelstack Tech",
+   "type": "mainboard",
+   "priceBand": [
+    175,
+    175
+   ],
+   "dates": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "listing": "2026-12-11"
+   },
+   "subscription": {
+    "total": 0.92
+   },
+   "listingPrice": 173.9,
+   "listingGainPercent": -0.63,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TravelstackTechLtd_57854958_70897.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "tmc-transformers-india-ipo",
+   "name": "TMC Transformers",
+   "type": "mainboard",
+   "priceBand": [
+    642,
+    642
+   ],
+   "dates": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "listing": "2026-12-11"
+   },
+   "subscription": {
+    "total": 3.25
+   },
+   "listingPrice": 700,
+   "listingGainPercent": 9.03,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TmcTransformersIndiaLtd_68819945_97148.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "shree-balajee-tapes-packaging-ipo",
+   "name": "Shree Balajee Tapes & Packaging",
+   "type": "sme",
+   "priceBand": [
+    114,
+    114
+   ],
+   "dates": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "listing": "2026-12-11"
+   },
+   "subscription": {
+    "total": 2.49
+   },
+   "listingPrice": 114,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShreeBalajeeTapesPackagingLtd_62709042_97557.png",
+   "registrar": "MAS Services",
+   "registrarUrl": "https://www.masserv.com/opt.asp"
+  },
+  {
+   "id": "vishwas-refoils-consumer-ipo",
+   "name": "Vishwas Refoils Consumer",
+   "type": "sme",
+   "priceBand": [
+    90,
+    90
+   ],
+   "dates": {
+    "open": "2026-12-03",
+    "close": "2026-12-07",
+    "allotment": "2026-12-08",
+    "listing": "2026-12-10"
+   },
+   "subscription": {
+    "total": 8.85
+   },
+   "listingPrice": 96,
+   "listingGainPercent": 6.67,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/VishwasRefoilsConsumerLtd_73139704_97558.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "encube-ethicals-ipo",
+   "name": "Encube Ethicals",
+   "type": "mainboard",
+   "priceBand": [
+    657,
+    657
+   ],
+   "dates": {
+    "open": "2026-12-03",
+    "close": "2026-12-07",
+    "allotment": "2026-12-08",
+    "listing": "2026-12-10"
+   },
+   "subscription": {
+    "total": 81.55
+   },
+   "listingPrice": 945,
+   "listingGainPercent": 43.84,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/EncubeEthicalsLtd_78180343_81443.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "monomark-engineering-ipo",
+   "name": "Monomark Engineering",
+   "type": "mainboard",
+   "priceBand": [
+    65,
+    65
+   ],
+   "dates": {
+    "open": "2026-12-02",
+    "close": "2026-12-04",
+    "allotment": "2026-12-07",
+    "listing": "2026-12-09"
+   },
+   "subscription": {
+    "total": 137.73
+   },
+   "listingPrice": 77,
+   "listingGainPercent": 18.46,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MonomarkEngineeringIndiaLtd_44622773_78081.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+  },
+  {
+   "id": "swara-baby-produts-ipo",
+   "name": "Swara Baby Products",
+   "type": "mainboard",
+   "priceBand": [
+    111,
+    111
+   ],
+   "dates": {
+    "open": "2026-12-02",
+    "close": "2026-12-04",
+    "allotment": "2026-12-07",
+    "listing": "2026-12-09"
+   },
+   "subscription": {
+    "total": 0.66
+   },
+   "listingPrice": 112.1,
+   "listingGainPercent": 0.99,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SwaraBabyProductsLtd_16374937_93486.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "matangi-rubber-ipo",
+   "name": "Matangi Rubber",
+   "type": "mainboard",
+   "priceBand": [
+    172,
+    172
+   ],
+   "dates": {
+    "open": "2026-12-01",
+    "close": "2026-12-03",
+    "allotment": "2026-12-04",
+    "listing": "2026-12-08"
+   },
+   "subscription": {
+    "total": 216.68
+   },
+   "listingPrice": 172,
+   "listingGainPercent": 0,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MatangiRubberLtd_97326274_40397.png",
+   "registrar": "Bigshare",
+   "registrarUrl": "https://www.bigshareonline.com/"
+  },
+  {
+   "id": "a-j-packaging-ipo",
+   "name": "A J Packaging",
+   "type": "sme",
+   "priceBand": [
+    180,
+    180
+   ],
+   "dates": {
+    "open": "2026-12-01",
+    "close": "2026-12-03",
+    "allotment": "2026-12-04",
+    "listing": "2026-12-08"
+   },
+   "listingPrice": 200,
+   "listingGainPercent": 11.11,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AJPackagingLtd_36705829_96752.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "airpro-technology-ipo",
+   "name": "Airpro Technology",
+   "type": "sme",
+   "priceBand": [
+    99,
+    99
+   ],
+   "dates": {
+    "open": "2026-11-27",
+    "close": "2026-12-01",
+    "allotment": "2026-12-02",
+    "listing": "2026-12-04"
+   },
+   "subscription": {
+    "total": 1.72
+   },
+   "listingPrice": 99.9,
+   "listingGainPercent": 0.91,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/AirproTechnologyIndiaLtd_83855400_97129.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "foodlink-fb-holdings-ipo",
+   "name": "Foodlink F&B Holdings",
+   "type": "mainboard",
+   "priceBand": [
+    191,
+    191
+   ],
+   "dates": {
+    "open": "2026-11-26",
+    "close": "2026-11-30",
+    "allotment": "2026-12-01",
+    "listing": "2026-12-03"
+   },
+   "subscription": {
+    "total": 3.04
+   },
+   "listingPrice": 192,
+   "listingGainPercent": 0.52,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/FoodlinkFBHoldingsIndiaLtd_38955861_95580.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  },
+  {
+   "id": "shree-siddhivinayak-greentech-industries-ipo",
+   "name": "Shree Siddhivinayak Greentech",
+   "type": "sme",
+   "priceBand": [
+    142,
+    142
+   ],
+   "dates": {
+    "open": "2026-11-25",
+    "close": "2026-11-27",
+    "allotment": "2026-11-30",
+    "listing": "2026-12-02"
+   },
+   "subscription": {
+    "total": 1.65
+   },
+   "listingPrice": 141,
+   "listingGainPercent": -0.7,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShreeSiddhivinayakGreentechIndustriesLtd_10660038_97267.png",
+   "registrar": "MAS Services",
+   "registrarUrl": "https://www.masserv.com/opt.asp"
+  },
+  {
+   "id": "watrana-rentals-ipo",
+   "name": "Watrana Rentals",
+   "type": "sme",
+   "priceBand": [
+    245,
+    245
+   ],
+   "dates": {
+    "open": "2026-11-19",
+    "close": "2026-11-23",
+    "allotment": "2026-11-25",
+    "listing": "2026-11-27"
+   },
+   "subscription": {
+    "total": 138.53
+   },
+   "listingPrice": 243,
+   "listingGainPercent": -0.82,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/WATRANARENTALSLIMITED_58487236_95596.png"
+  },
+  {
+   "id": "mahanadi-coalfields-ipo",
+   "name": "Mahanadi Coalfields",
+   "type": "mainboard",
+   "priceBand": [
+    136,
+    136
+   ],
+   "dates": {
+    "open": "2026-11-19",
+    "close": "2026-11-23",
+    "allotment": "2026-11-25",
+    "listing": "2026-11-27"
+   },
+   "subscription": {
+    "total": 1.51
+   },
+   "listingPrice": 134,
+   "listingGainPercent": -1.47,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MahanadiCoalfieldsLtd_38226590_5575.png",
+   "registrar": "KFintech",
+   "registrarUrl": "https://ipostatus.kfintech.com/"
+  },
+  {
+   "id": "crystal-crop-protection-ipo",
+   "name": "Crystal Crop Protection",
+   "type": "mainboard",
+   "priceBand": [
+    272,
+    272
+   ],
+   "dates": {
+    "open": "2026-11-18",
+    "close": "2026-11-20",
+    "allotment": "2026-11-23",
+    "listing": "2026-11-26"
+   },
+   "subscription": {
+    "total": 16.63
+   },
+   "listingPrice": 278,
+   "listingGainPercent": 2.21,
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/CrystalCropProtectionLtd_37963573_64850.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+  }
+ ]
+}
