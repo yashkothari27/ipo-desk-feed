@@ -19,14 +19,16 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 2.33,
+    "total": 2.36,
     "qib": 0.66,
-    "nii": 6.74,
-    "retail": 1.38
+    "nii": 6.82,
+    "retail": 1.43
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
-   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html"
+   "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html",
+   "gmp": 4.5,
+   "gmpPercent": 1.7
   },
   {
    "id": "oswal-cables-ipo",
@@ -52,7 +54,9 @@
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
-   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "gmp": 3.5,
+   "gmpPercent": 3.3
   },
   {
    "id": "shriram-food-industry-ipo",
@@ -71,14 +75,16 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 4.17,
+    "total": 4.1,
     "qib": 15.67,
-    "nii": 10.66,
-    "retail": 1.32
+    "nii": 10.54,
+    "retail": 1.28
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
-   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "gmp": 0,
+   "gmpPercent": 0
   },
   {
    "id": "conceptia-technologies-ipo",
@@ -97,14 +103,16 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 88.64,
+    "total": 91.57,
     "qib": 0.01,
-    "nii": 111.17,
-    "retail": 125.87
+    "nii": 114.71,
+    "retail": 130.1
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
    "registrar": "Integrated Registry",
-   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx"
+   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx",
+   "gmp": 47.3,
+   "gmpPercent": 58.4
   },
   {
    "id": "ndr-invit-trust-ipo",
@@ -131,7 +139,9 @@
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/NDRINVITTrust_27153483_92808.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true
+   "allotmentOut": true,
+   "gmp": 0,
+   "gmpPercent": 0
   },
   {
    "id": "supreet-chemicals-ipo",
@@ -158,7 +168,9 @@
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SupreetChemicalsLtd_13092851_95832.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true
+   "allotmentOut": true,
+   "gmp": 10,
+   "gmpPercent": 7
   },
   {
    "id": "krishna-buildspace-ipo",
@@ -185,7 +197,9 @@
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/KRISHNABUILDSPACELIMITED_34759638_96387.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true
+   "allotmentOut": true,
+   "gmp": 3.5,
+   "gmpPercent": 2.6
   },
   {
    "id": "sagar-defence-engineering-ipo",
@@ -212,7 +226,9 @@
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SagarDefenceEngineeringLtd_84016506_97893.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true
+   "allotmentOut": true,
+   "gmp": 0.8,
+   "gmpPercent": 0.8
   },
   {
    "id": "maharaja-polyfab-ipo",
@@ -233,7 +249,9 @@
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MaharajaPolyfabLtd_84260698_97597.png",
    "registrar": "Purva Sharegistry",
    "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
-   "allotmentOut": true
+   "allotmentOut": true,
+   "gmp": 0,
+   "gmpPercent": 0
   },
   {
    "id": "ecofuel-systems-india-ipo",
