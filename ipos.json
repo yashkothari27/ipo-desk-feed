@@ -19,10 +19,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 7.12,
-    "qib": 0.97,
-    "nii": 20.63,
-    "retail": 4.84
+    "total": 11.25,
+    "qib": 1.52,
+    "nii": 35.14,
+    "retail": 6.58
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
@@ -101,18 +101,18 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 3.21,
-    "qib": 0.49,
-    "nii": 6.37,
-    "retail": 3.38
+    "total": 5.38,
+    "qib": 1.38,
+    "nii": 13.25,
+    "retail": 4.23
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "gmp": 3,
-   "gmpPercent": 2.8,
+   "gmp": 2.8,
+   "gmpPercent": 2.6,
    "gmpRange": [
-    2,
+    1.5,
     4
    ],
    "gmpSources": 2,
@@ -127,7 +127,7 @@
     ],
     [
      "2026-12-30",
-     3
+     2.8
     ]
    ],
    "company": {
@@ -164,6 +164,85 @@
    "rhp": 2
   },
   {
+   "id": "conceptia-technologies-ipo",
+   "name": "Conceptia Technologies",
+   "type": "sme",
+   "priceBand": [
+    77,
+    81
+   ],
+   "lotSize": 1600,
+   "issueSizeCr": 21.07,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-04"
+   },
+   "subscription": {
+    "total": 907.47,
+    "qib": 195.28,
+    "nii": 1443.7,
+    "retail": 999.55
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
+   "registrar": "Integrated Registry",
+   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx",
+   "gmp": 47.8,
+   "gmpPercent": 59,
+   "gmpRange": [
+    47,
+    48.5
+   ],
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2026-12-28",
+     50
+    ],
+    [
+     "2026-12-29",
+     46
+    ],
+    [
+     "2026-12-30",
+     47.8
+    ]
+   ],
+   "company": {
+    "about": "Conceptia Technologies is a Bengaluru-based engineering company with roots in naval architecture and marine design. It provides engineering services, resells engineering software such as SolidWorks, and supplies skilled technical staff to marine, aerospace, defence, energy and manufacturing clients.",
+    "founded": 2004,
+    "md": "Anildas Narayanapillai Thulasidas",
+    "sector": "Engineering services and software",
+    "faceValue": 10,
+    "isin": "INE1MDB01015",
+    "documentUrl": "https://www.conceptia.in/wp-content/uploads/2026/12/Conceptia_RHP-19122026.pdf",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 68.19,
+       "profit": 3.13
+      },
+      {
+       "year": "FY2025",
+       "revenue": 62.2,
+       "profit": 1.79
+      },
+      {
+       "year": "FY2026",
+       "revenue": 91.78,
+       "profit": 6.03
+      }
+     ]
+    },
+    "promoterHoldingPct": 52.5
+   },
+   "rhp": 2
+  },
+  {
    "id": "shriram-food-industry-ipo",
    "name": "Shriram Food Industry",
    "type": "mainboard",
@@ -180,10 +259,10 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 9.31,
-    "qib": 16.52,
-    "nii": 19.54,
-    "retail": 4.98
+    "total": 11.72,
+    "qib": 19.63,
+    "nii": 24.28,
+    "retail": 6.42
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
@@ -237,84 +316,6 @@
     "promoterHoldingPct": 93.45
    },
    "rhp": 2
-  },
-  {
-   "id": "conceptia-technologies-ipo",
-   "name": "Conceptia Technologies",
-   "type": "sme",
-   "priceBand": [
-    77,
-    81
-   ],
-   "lotSize": 1600,
-   "issueSizeCr": 21.07,
-   "dates": {
-    "open": "2026-12-28",
-    "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "listing": "2027-01-04"
-   },
-   "subscription": {
-    "total": 541.34,
-    "qib": 68.36,
-    "nii": 788.62,
-    "retail": 665.95
-   },
-   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
-   "registrar": "Integrated Registry",
-   "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx",
-   "gmp": 46,
-   "gmpPercent": 56.8,
-   "gmpRange": [
-    45,
-    47
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-28",
-     50
-    ],
-    [
-     "2026-12-29",
-     46
-    ],
-    [
-     "2026-12-30",
-     46
-    ]
-   ],
-   "company": {
-    "about": "Conceptia Technologies is a Bengaluru-based engineering company with roots in naval architecture and marine design. It provides engineering services, resells engineering software such as SolidWorks, and supplies skilled technical staff to marine, aerospace, defence, energy and manufacturing clients.",
-    "founded": 2004,
-    "md": "Anildas Narayanapillai Thulasidas",
-    "sector": "Engineering services and software",
-    "faceValue": 10,
-    "isin": "INE1MDB01015",
-    "documentUrl": "https://www.conceptia.in/wp-content/uploads/2026/12/Conceptia_RHP-19122026.pdf",
-    "source": "Red herring prospectus, December 2026",
-    "financials": {
-     "unit": "₹ Cr",
-     "years": [
-      {
-       "year": "FY2024",
-       "revenue": 68.19,
-       "profit": 3.13
-      },
-      {
-       "year": "FY2025",
-       "revenue": 62.2,
-       "profit": 1.79
-      },
-      {
-       "year": "FY2026",
-       "revenue": 91.78,
-       "profit": 6.03
-      }
-     ]
-    },
-    "promoterHoldingPct": 52.5
-   }
   },
   {
    "id": "ndr-invit-trust-ipo",
