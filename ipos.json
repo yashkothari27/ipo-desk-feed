@@ -19,10 +19,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 5.84,
+    "total": 7.12,
     "qib": 0.97,
-    "nii": 16.52,
-    "retail": 4.05
+    "nii": 20.63,
+    "retail": 4.84
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
@@ -82,8 +82,7 @@
     },
     "promoterHoldingPct": 67.41
    },
-   "rhpTried": 1,
-   "rhp": true
+   "rhp": 2
   },
   {
    "id": "oswal-cables-ipo",
@@ -102,10 +101,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 2.55,
-    "qib": 0.46,
-    "nii": 4.56,
-    "retail": 2.86
+    "total": 3.21,
+    "qib": 0.49,
+    "nii": 6.37,
+    "retail": 3.38
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
@@ -162,8 +161,7 @@
     },
     "promoterHoldingPct": 60.74
    },
-   "rhpTried": 1,
-   "rhp": true
+   "rhp": 2
   },
   {
    "id": "shriram-food-industry-ipo",
@@ -182,10 +180,10 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 8.19,
-    "qib": 16,
-    "nii": 17.68,
-    "retail": 4.16
+    "total": 9.31,
+    "qib": 16.52,
+    "nii": 19.54,
+    "retail": 4.98
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
@@ -238,8 +236,7 @@
     },
     "promoterHoldingPct": 93.45
    },
-   "rhpTried": 1,
-   "rhp": true
+   "rhp": 2
   },
   {
    "id": "conceptia-technologies-ipo",
@@ -258,10 +255,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 439.65,
-    "qib": 29.13,
-    "nii": 634.22,
-    "retail": 559.49
+    "total": 541.34,
+    "qib": 68.36,
+    "nii": 788.62,
+    "retail": 665.95
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
    "registrar": "Integrated Registry",
