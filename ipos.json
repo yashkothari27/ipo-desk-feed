@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "attribution": "IPO data from Groww (https://groww.in/ipo)",
  "ipos": [
   {
@@ -19,18 +19,18 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 3.3,
-    "qib": 0.79,
-    "nii": 9.12,
-    "retail": 2.24
+    "total": 5.84,
+    "qib": 0.97,
+    "nii": 16.52,
+    "retail": 4.05
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/TranslineTechnologiesLtd_78791318_34155.png",
    "registrar": "Bigshare",
    "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html",
-   "gmp": 5,
-   "gmpPercent": 1.9,
+   "gmp": 3.9,
+   "gmpPercent": 1.5,
    "gmpRange": [
-    5,
+    2.75,
     5
    ],
    "gmpSources": 2,
@@ -46,6 +46,10 @@
     [
      "2026-12-29",
      5
+    ],
+    [
+     "2026-12-30",
+     3.9
     ]
    ],
    "company": {
@@ -77,7 +81,9 @@
      ]
     },
     "promoterHoldingPct": 67.41
-   }
+   },
+   "rhpTried": 1,
+   "rhp": true
   },
   {
    "id": "oswal-cables-ipo",
@@ -96,10 +102,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 1.35,
+    "total": 2.55,
     "qib": 0.46,
-    "nii": 1.76,
-    "retail": 1.68
+    "nii": 4.56,
+    "retail": 2.86
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/OswalCablesLtd_91965456_33828.png",
    "registrar": "MUFG Intime",
@@ -118,6 +124,10 @@
     ],
     [
      "2026-12-29",
+     3
+    ],
+    [
+     "2026-12-30",
      3
     ]
    ],
@@ -151,7 +161,9 @@
      ]
     },
     "promoterHoldingPct": 60.74
-   }
+   },
+   "rhpTried": 1,
+   "rhp": true
   },
   {
    "id": "shriram-food-industry-ipo",
@@ -170,10 +182,10 @@
     "listing": "2027-01-01"
    },
    "subscription": {
-    "total": 5.72,
-    "qib": 15.81,
-    "nii": 13.84,
-    "retail": 2.22
+    "total": 8.19,
+    "qib": 16,
+    "nii": 17.68,
+    "retail": 4.16
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
    "registrar": "MUFG Intime",
@@ -188,6 +200,10 @@
    "gmpHistory": [
     [
      "2026-12-29",
+     0
+    ],
+    [
+     "2026-12-30",
      0
     ]
    ],
@@ -221,7 +237,9 @@
      ]
     },
     "promoterHoldingPct": 93.45
-   }
+   },
+   "rhpTried": 1,
+   "rhp": true
   },
   {
    "id": "conceptia-technologies-ipo",
@@ -240,10 +258,10 @@
     "listing": "2027-01-04"
    },
    "subscription": {
-    "total": 180.66,
-    "qib": 0.01,
-    "nii": 239.75,
-    "retail": 248.87
+    "total": 439.65,
+    "qib": 29.13,
+    "nii": 634.22,
+    "retail": 559.49
    },
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ConceptiaTechnologiesLtd_79412280_97711.png",
    "registrar": "Integrated Registry",
@@ -262,6 +280,10 @@
     ],
     [
      "2026-12-29",
+     46
+    ],
+    [
+     "2026-12-30",
      46
     ]
    ],
@@ -302,40 +324,23 @@
    "name": "NDR INVIT Trust",
    "type": "mainboard",
    "priceBand": [
-    144,
+    145,
     145
    ],
-   "lotSize": 103,
-   "issueSizeCr": 750,
    "dates": {
     "open": "2026-12-18",
     "close": "2026-12-22",
     "allotment": "2026-12-28",
-    "listing": "2026-12-31"
+    "listing": "2026-12-30"
    },
    "subscription": {
-    "total": 0.74,
-    "qib": 0.96,
-    "nii": 0.47,
-    "retail": 0
+    "total": 0.74
    },
+   "listingPrice": 143.53,
+   "listingGainPercent": -1.01,
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/NDRINVITTrust_27153483_92808.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true,
-   "gmp": 0,
-   "gmpPercent": 0,
-   "gmpRange": [
-    0,
-    0
-   ],
-   "gmpSources": 1,
-   "gmpHistory": [
-    [
-     "2026-12-29",
-     0
-    ]
-   ],
    "company": {
     "about": "NDR InvIT is an infrastructure investment trust that owns warehouses and industrial parks across 18 Indian cities and earns rental income from them. It is sponsored by NDR Warehousing. Its units are already privately listed, and this offer converts it into a publicly offered trust; investors buy units, not company shares.",
     "founded": 2023,
@@ -365,11 +370,9 @@
    "name": "Supreet Chemicals",
    "type": "mainboard",
    "priceBand": [
-    134,
+    142,
     142
    ],
-   "lotSize": 105,
-   "issueSizeCr": 400,
    "dates": {
     "open": "2026-12-22",
     "close": "2026-12-24",
@@ -377,32 +380,13 @@
     "listing": "2026-12-30"
    },
    "subscription": {
-    "total": 42.14,
-    "qib": 27.38,
-    "nii": 118.19,
-    "retail": 17.97
+    "total": 42.14
    },
+   "listingPrice": 153,
+   "listingGainPercent": 7.75,
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SupreetChemicalsLtd_13092851_95832.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true,
-   "gmp": 10.3,
-   "gmpPercent": 7.3,
-   "gmpRange": [
-    9.5,
-    11
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-23",
-     11
-    ],
-    [
-     "2026-12-29",
-     10.3
-    ]
-   ],
    "company": {
     "about": "Supreet Chemicals makes specialty chemical intermediates, the ingredients other manufacturers use to make their products. Its customers are in textiles, pharmaceuticals, performance chemicals, personal care and agrochemicals. It is based in Vapi, Gujarat.",
     "founded": 1992,
@@ -439,11 +423,9 @@
    "name": "Krishna Buildspace",
    "type": "mainboard",
    "priceBand": [
-    129,
+    136,
     136
    ],
-   "lotSize": 110,
-   "issueSizeCr": 134.64,
    "dates": {
     "open": "2026-12-22",
     "close": "2026-12-24",
@@ -451,32 +433,13 @@
     "listing": "2026-12-30"
    },
    "subscription": {
-    "total": 6.28,
-    "qib": 1.9,
-    "nii": 9.95,
-    "retail": 7.2
+    "total": 6.28
    },
+   "listingPrice": 138.99,
+   "listingGainPercent": 2.2,
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/KRISHNABUILDSPACELIMITED_34759638_96387.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true,
-   "gmp": 4,
-   "gmpPercent": 2.9,
-   "gmpRange": [
-    3,
-    5
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-23",
-     5
-    ],
-    [
-     "2026-12-29",
-     4
-    ]
-   ],
    "company": {
     "about": "Krishna Buildspace is an Ahmedabad-based engineering, procurement and construction company that handles projects from design through execution. Its work is mostly won through competitive tenders, and its subsidiaries handle specialised parts such as mechanical, electrical, plumbing and wastewater work.",
     "founded": 2013,
@@ -514,11 +477,9 @@
    "name": "Sagar Defence Engineering",
    "type": "mainboard",
    "priceBand": [
-    93,
+    98,
     98
    ],
-   "lotSize": 153,
-   "issueSizeCr": 3409.5,
    "dates": {
     "open": "2026-12-22",
     "close": "2026-12-24",
@@ -526,32 +487,13 @@
     "listing": "2026-12-30"
    },
    "subscription": {
-    "total": 1.72,
-    "qib": 1.4,
-    "nii": 1.71,
-    "retail": 2.7
+    "total": 1.72
    },
+   "listingPrice": 105,
+   "listingGainPercent": 7.14,
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/SagarDefenceEngineeringLtd_84016506_97893.png",
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true,
-   "gmp": 0.8,
-   "gmpPercent": 0.8,
-   "gmpRange": [
-    0.5,
-    1
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-23",
-     1
-    ],
-    [
-     "2026-12-29",
-     0.8
-    ]
-   ],
    "company": {
     "about": "Sagar Defence Engineering designs and manufactures unmanned systems for use at sea, underwater, in the air and in hazardous settings. Its own autonomy and command software runs across these platforms. It serves defence, commercial, scientific and industrial uses.",
     "founded": 2015,
@@ -591,31 +533,17 @@
     84,
     84
    ],
-   "lotSize": 1600,
-   "issueSizeCr": 47.07,
    "dates": {
     "open": "2026-12-22",
     "close": "2026-12-24",
     "allotment": "2026-12-28",
     "listing": "2026-12-30"
    },
+   "listingPrice": 84,
+   "listingGainPercent": 0,
    "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/MaharajaPolyfabLtd_84260698_97597.png",
    "registrar": "Purva Sharegistry",
    "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
-   "allotmentOut": true,
-   "gmp": 0,
-   "gmpPercent": 0,
-   "gmpRange": [
-    0,
-    0
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-29",
-     0
-    ]
-   ],
    "company": {
     "about": "Maharaja Polyfab makes polypropylene woven and laminated bags used to pack goods such as animal feed, food products, minerals and seeds. It sells to business customers and runs two manufacturing units in Bargarh, Odisha.",
     "founded": 2021,
