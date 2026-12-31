@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "attribution": "IPO data from Groww (https://groww.in/ipo)",
  "ipos": [
   {
@@ -54,6 +54,10 @@
     ],
     [
      "2026-12-31",
+     3.4
+    ],
+    [
+     "2027-01-01",
      3.4
     ]
    ],
@@ -115,10 +119,10 @@
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
    "allotmentOut": true,
-   "gmp": 2.5,
-   "gmpPercent": 2.4,
+   "gmp": 3,
+   "gmpPercent": 2.8,
    "gmpRange": [
-    1,
+    2,
     4
    ],
    "gmpSources": 2,
@@ -138,6 +142,10 @@
     [
      "2026-12-31",
      2.5
+    ],
+    [
+     "2027-01-01",
+     3
     ]
    ],
    "company": {
@@ -199,11 +207,11 @@
    "registrar": "Integrated Registry",
    "registrarUrl": "https://www.integratedregistry.in/IRMS_V2/IPO.aspx",
    "allotmentOut": true,
-   "gmp": 48.5,
-   "gmpPercent": 59.9,
+   "gmp": 49,
+   "gmpPercent": 60.5,
    "gmpRange": [
     47,
-    50
+    51
    ],
    "gmpSources": 2,
    "gmpHistory": [
@@ -222,6 +230,10 @@
     [
      "2026-12-31",
      48.5
+    ],
+    [
+     "2027-01-01",
+     49
     ]
    ],
    "company": {
@@ -283,27 +295,6 @@
    "registrar": "MUFG Intime",
    "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
    "allotmentOut": true,
-   "gmp": 0,
-   "gmpPercent": 0,
-   "gmpRange": [
-    0,
-    0
-   ],
-   "gmpSources": 2,
-   "gmpHistory": [
-    [
-     "2026-12-29",
-     0
-    ],
-    [
-     "2026-12-30",
-     0
-    ],
-    [
-     "2026-12-31",
-     0
-    ]
-   ],
    "company": {
     "about": "Shriram Food Industry mainly exports rice to other businesses overseas, including parboiled, white and broken rice. It runs facilities in Nagpur and Kachchh, and also sells rice bought ready-processed from third parties. It is part of the Greta Group.",
     "founded": 2014,
