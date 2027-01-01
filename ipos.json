@@ -28,10 +28,10 @@
    "registrar": "Bigshare",
    "registrarUrl": "https://www.bigshareonline.com/ipo_allotment.html",
    "allotmentOut": true,
-   "gmp": 3.4,
-   "gmpPercent": 1.3,
+   "gmp": 3.3,
+   "gmpPercent": 1.2,
    "gmpRange": [
-    1.75,
+    1.5,
     5
    ],
    "gmpSources": 2,
@@ -58,7 +58,7 @@
     ],
     [
      "2027-01-01",
-     3.4
+     3.3
     ]
    ],
    "company": {
@@ -182,6 +182,78 @@
    "rhp": 2
   },
   {
+   "id": "shriram-food-industry-ipo",
+   "name": "Shriram Food Industry",
+   "type": "mainboard",
+   "priceBand": [
+    52,
+    57
+   ],
+   "lotSize": 260,
+   "issueSizeCr": 150.48,
+   "dates": {
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "allotment": "2026-12-31",
+    "listing": "2027-01-04"
+   },
+   "subscription": {
+    "total": 11.72,
+    "qib": 19.63,
+    "nii": 24.28,
+    "retail": 6.42
+   },
+   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
+   "registrar": "MUFG Intime",
+   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+   "allotmentOut": true,
+   "gmp": 0,
+   "gmpPercent": 0,
+   "gmpRange": [
+    0,
+    0
+   ],
+   "gmpSources": 2,
+   "gmpHistory": [
+    [
+     "2027-01-01",
+     0
+    ]
+   ],
+   "company": {
+    "about": "Shriram Food Industry mainly exports rice to other businesses overseas, including parboiled, white and broken rice. It runs facilities in Nagpur and Kachchh, and also sells rice bought ready-processed from third parties. It is part of the Greta Group.",
+    "founded": 2014,
+    "md": "Anup Ramavtar Goyal",
+    "sector": "Rice processing and export",
+    "faceValue": 10,
+    "isin": "INE0QY301015",
+    "documentUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
+    "source": "Red herring prospectus, December 2026",
+    "financials": {
+     "unit": "₹ Cr",
+     "years": [
+      {
+       "year": "FY2024",
+       "revenue": 666.05,
+       "profit": 14.48
+      },
+      {
+       "year": "FY2025",
+       "revenue": 1359.45,
+       "profit": 42.76
+      },
+      {
+       "year": "FY2026",
+       "revenue": 1346.15,
+       "profit": 32.35
+      }
+     ]
+    },
+    "promoterHoldingPct": 93.45
+   },
+   "rhp": 2
+  },
+  {
    "id": "conceptia-technologies-ipo",
    "name": "Conceptia Technologies",
    "type": "sme",
@@ -266,65 +338,6 @@
      ]
     },
     "promoterHoldingPct": 52.5
-   },
-   "rhp": 2
-  },
-  {
-   "id": "shriram-food-industry-ipo",
-   "name": "Shriram Food Industry",
-   "type": "mainboard",
-   "priceBand": [
-    52,
-    57
-   ],
-   "lotSize": 260,
-   "issueSizeCr": 150.48,
-   "dates": {
-    "open": "2026-12-28",
-    "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "listing": "2027-01-01"
-   },
-   "subscription": {
-    "total": 11.72,
-    "qib": 19.63,
-    "nii": 24.28,
-    "retail": 6.42
-   },
-   "logo": "https://assets-netstorage.groww.in/stocks-ipo/logos/ShriramFoodIndustryLtd_19883198_79736.png",
-   "registrar": "MUFG Intime",
-   "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-   "allotmentOut": true,
-   "company": {
-    "about": "Shriram Food Industry mainly exports rice to other businesses overseas, including parboiled, white and broken rice. It runs facilities in Nagpur and Kachchh, and also sells rice bought ready-processed from third parties. It is part of the Greta Group.",
-    "founded": 2014,
-    "md": "Anup Ramavtar Goyal",
-    "sector": "Rice processing and export",
-    "faceValue": 10,
-    "isin": "INE0QY301015",
-    "documentUrl": "https://cmsapi.choiceindia.com/assets/e30ec02b-13e8-4a8c-bba7-d97fffbbe6e9",
-    "source": "Red herring prospectus, December 2026",
-    "financials": {
-     "unit": "₹ Cr",
-     "years": [
-      {
-       "year": "FY2024",
-       "revenue": 666.05,
-       "profit": 14.48
-      },
-      {
-       "year": "FY2025",
-       "revenue": 1359.45,
-       "profit": 42.76
-      },
-      {
-       "year": "FY2026",
-       "revenue": 1346.15,
-       "profit": 32.35
-      }
-     ]
-    },
-    "promoterHoldingPct": 93.45
    },
    "rhp": 2
   },
